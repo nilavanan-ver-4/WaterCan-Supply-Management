@@ -1,0 +1,88 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+/* Begin PBXBuildFile section */
+		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; settings = {COMPILER_FLAGS = "-Werror"; }; };
+/* End PBXBuildFile section */
+/* Begin PBXCopyFilesBuildPhase section */
+		03604FFD1D2C1A8A00E0B446 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "ShellScript";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build\n/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" embed\n";
+		};
+/* End PBXCopyFilesBuildPhase section */
+/* Begin PBXGroup section */
+		034768BA23A5A9250067117D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1498D2321E8E86210040F4C2 /* Runner */ = {
+			isa = PBXGroup;
+			children = (
+				034768BA23A5A9250067117D /* Resources */,
+			);
+			path = Runner;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		03604FFD1D2C1A8A00E0B446 /* Runner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03604FFD1D2C1A8A00E0B446;
+			buildPhases = (
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Runner;
+			productName = Runner;
+			productReference = 03604FFD1D2C1A8A00E0B446;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		29B13110FEFDCBF368714F3F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1300;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					03604FFD1D2C1A8A00E0B446 = {
+						CreatedOnToolsVersion = 7.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 29B13110FEFDCBF368714F3F;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			mainGroup = 29B13110FEFDCBF368714F3F;
+			productRefGroup = 29B13110FEFDCBF368714F3F;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				03604FFD1D2C1A8A00E0B446 /* Runner */,
+			);
+		};
+/* End PBXProject section */
+	};
+	rootObject = 29B13110FEFDCBF368714F3F /* Project object */;
+}
